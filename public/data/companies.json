@@ -1,0 +1,12 @@
+[
+  { "operator": "Amazon (AWS)", "facilities_count": 120, "total_capacity_mw": 12000, "loudoun_mw": 7500, "prince_william_mw": 3500, "fairfax_mw": 500, "other_mw": 500, "color": "#ff9900", "pipeline_mw": 15000 },
+  { "operator": "Microsoft", "facilities_count": 80, "total_capacity_mw": 9500, "loudoun_mw": 5000, "prince_william_mw": 3500, "fairfax_mw": 500, "other_mw": 500, "color": "#00a4ef", "pipeline_mw": 12000 },
+  { "operator": "Google", "facilities_count": 35, "total_capacity_mw": 4200, "loudoun_mw": 2500, "prince_william_mw": 1000, "fairfax_mw": 500, "other_mw": 200, "color": "#4285f4", "pipeline_mw": 5000 },
+  { "operator": "Meta", "facilities_count": 20, "total_capacity_mw": 3800, "loudoun_mw": 1200, "prince_william_mw": 2000, "fairfax_mw": 200, "other_mw": 400, "color": "#0668e1", "pipeline_mw": 6000 },
+  { "operator": "Equinix", "facilities_count": 25, "total_capacity_mw": 2100, "loudoun_mw": 1800, "prince_william_mw": 100, "fairfax_mw": 200, "other_mw": 0, "color": "#e31937", "pipeline_mw": 1000 },
+  { "operator": "QTS/Digital Realty", "facilities_count": 15, "total_capacity_mw": 1500, "loudoun_mw": 1200, "prince_william_mw": 200, "fairfax_mw": 100, "other_mw": 0, "color": "#7c3aed", "pipeline_mw": 800 },
+  { "operator": "CyrusOne", "facilities_count": 10, "total_capacity_mw": 900, "loudoun_mw": 800, "prince_william_mw": 50, "fairfax_mw": 50, "other_mw": 0, "color": "#0891b2", "pipeline_mw": 500 },
+  { "operator": "Iron Mountain", "facilities_count": 8, "total_capacity_mw": 600, "loudoun_mw": 500, "prince_william_mw": 50, "fairfax_mw": 50, "other_mw": 0, "color": "#78350f", "pipeline_mw": 200 },
+  { "operator": "NTT Global", "facilities_count": 6, "total_capacity_mw": 480, "loudoun_mw": 400, "prince_william_mw": 50, "fairfax_mw": 30, "other_mw": 0, "color": "#065f46", "pipeline_mw": 300 },
+  { "operator": "Other Operators", "facilities_count": 35, "total_capacity_mw": 2796, "loudoun_mw": 1800, "prince_william_mw": 600, "fairfax_mw": 250, "other_mw": 146, "color": "#94a3b8", "pipeline_mw": 1200 }
+]

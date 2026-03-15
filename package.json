@@ -1,0 +1,26 @@
+{
+  "name": "nova-data-center-energy-usage",
+  "version": "1.0.0",
+  "description": "An interactive D3.js data visualization analyzing the energy consumption, environmental impact, and infrastructure strain caused by the explosive growth of data centers in Northern Virginia — the largest data center market on Earth.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/d3-sankey": "^0.12.5",
+    "@types/topojson-client": "^3.1.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "d3-sankey": "^0.12.3",
+    "topojson-client": "^3.1.0"
+  }
+}

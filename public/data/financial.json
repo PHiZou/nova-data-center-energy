@@ -1,0 +1,13 @@
+[
+  { "fiscal_year": 2016, "county": "loudoun", "dc_personal_property_tax": 320000000, "dc_total_revenue": 450000000, "dc_share_general_fund_pct": 22, "residential_tax_rate": 1.05, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2045000000 },
+  { "fiscal_year": 2017, "county": "loudoun", "dc_personal_property_tax": 370000000, "dc_total_revenue": 520000000, "dc_share_general_fund_pct": 24, "residential_tax_rate": 1.035, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2167000000 },
+  { "fiscal_year": 2018, "county": "loudoun", "dc_personal_property_tax": 420000000, "dc_total_revenue": 590000000, "dc_share_general_fund_pct": 26, "residential_tax_rate": 1.025, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2269000000 },
+  { "fiscal_year": 2019, "county": "loudoun", "dc_personal_property_tax": 480000000, "dc_total_revenue": 670000000, "dc_share_general_fund_pct": 28, "residential_tax_rate": 1.005, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2393000000 },
+  { "fiscal_year": 2020, "county": "loudoun", "dc_personal_property_tax": 540000000, "dc_total_revenue": 760000000, "dc_share_general_fund_pct": 30, "residential_tax_rate": 0.98, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2533000000 },
+  { "fiscal_year": 2021, "county": "loudoun", "dc_personal_property_tax": 600000000, "dc_total_revenue": 855000000, "dc_share_general_fund_pct": 32, "residential_tax_rate": 0.965, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2672000000 },
+  { "fiscal_year": 2022, "county": "loudoun", "dc_personal_property_tax": 660000000, "dc_total_revenue": 940000000, "dc_share_general_fund_pct": 34, "residential_tax_rate": 0.935, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2765000000 },
+  { "fiscal_year": 2023, "county": "loudoun", "dc_personal_property_tax": 720000000, "dc_total_revenue": 1030000000, "dc_share_general_fund_pct": 36, "residential_tax_rate": 0.875, "cost_per_dollar_revenue": 0.04, "general_fund_total": 2861000000 },
+  { "fiscal_year": 2024, "county": "loudoun", "dc_personal_property_tax": 770000000, "dc_total_revenue": 1110000000, "dc_share_general_fund_pct": 37, "residential_tax_rate": 0.845, "cost_per_dollar_revenue": 0.04, "general_fund_total": 3000000000 },
+  { "fiscal_year": 2025, "county": "loudoun", "dc_personal_property_tax": 795000000, "dc_total_revenue": 1160000000, "dc_share_general_fund_pct": 38, "residential_tax_rate": 0.83, "cost_per_dollar_revenue": 0.04, "general_fund_total": 3053000000 },
+  { "fiscal_year": 2026, "county": "loudoun", "dc_personal_property_tax": 820000000, "dc_total_revenue": 1200000000, "dc_share_general_fund_pct": 38, "residential_tax_rate": 0.83, "cost_per_dollar_revenue": 0.04, "general_fund_total": 3158000000 }
+]

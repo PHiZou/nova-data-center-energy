@@ -1,0 +1,8 @@
+[
+  { "year": 2024, "source": "natural_gas", "label": "Natural Gas", "generation_gwh": 48200, "share_pct": 51.2, "co2_tons": 19500000, "trend": "increasing", "color": "#ef4444" },
+  { "year": 2024, "source": "nuclear", "label": "Nuclear", "generation_gwh": 28300, "share_pct": 30.1, "co2_tons": 0, "trend": "stable", "color": "#8b5cf6" },
+  { "year": 2024, "source": "renewables", "label": "Solar & Wind", "generation_gwh": 7500, "share_pct": 8.0, "co2_tons": 0, "trend": "increasing", "color": "#22c55e" },
+  { "year": 2024, "source": "coal", "label": "Coal", "generation_gwh": 4700, "share_pct": 5.0, "co2_tons": 4700000, "trend": "decreasing", "color": "#78716c" },
+  { "year": 2024, "source": "offshore_wind", "label": "Offshore Wind (planned)", "generation_gwh": 2400, "share_pct": 2.5, "co2_tons": 0, "trend": "increasing", "color": "#0ea5e9" },
+  { "year": 2024, "source": "hydro_other", "label": "Hydro & Other", "generation_gwh": 3000, "share_pct": 3.2, "co2_tons": 0, "trend": "stable", "color": "#06b6d4" }
+]

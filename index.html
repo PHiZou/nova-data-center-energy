@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA Data Center Energy — The Cloud Has a Weight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Site Navigation -->
+  <nav id="site-nav">
+    <div class="nav-logo">NOVA Data Center Energy</div>
+    <ul class="nav-links">
+      <li><a href="#section-intro" class="nav-link active">Intro</a></li>
+      <li><a href="#section-demand" class="nav-link">Demand</a></li>
+      <li><a href="#section-grid" class="nav-link">Grid</a></li>
+      <li><a href="#section-energy" class="nav-link">Energy</a></li>
+      <li><a href="#section-water" class="nav-link">Water</a></li>
+      <li><a href="#section-money" class="nav-link">Money</a></li>
+      <li><a href="#section-future" class="nav-link">Future</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== SECTION 1: INTRO + FACILITY MAP ===================== -->
+  <section id="section-intro" class="scroll-section full-bleed intro-section">
+    <div class="intro-hero">
+      <div class="intro-text-block">
+        <p class="eyebrow">Northern Virginia · Data Center Alley</p>
+        <h1 class="hero-headline">The Cloud Has a Weight</h1>
+        <p class="hero-subhead">
+          This strip of suburbs routes more internet traffic than anywhere on Earth.
+          It consumes more electricity than many countries. And it's just getting started.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <span class="stat-number" id="stat-facilities">354</span>
+            <span class="stat-label">Data Centers in Virginia</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-number">13%</span>
+            <span class="stat-label">of Global Data Center Capacity</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-number">24%</span>
+            <span class="stat-label">of Virginia Electricity Sales</span>
+          </div>
+        </div>
+        <a href="#section-demand" class="scroll-cta">Explore the data ↓</a>
+      </div>
+    </div>
+
+    <!-- Map scrollytelling -->
+    <div class="scrollytelling-container" id="map-scrollytelling">
+      <div class="sticky-viz" id="map-sticky">
+        <div id="facility-map-container" class="viz-container">
+          <svg id="facility-map"></svg>
+          <div id="map-legend" class="map-legend"></div>
+          <div id="map-tooltip" class="tooltip hidden"></div>
+        </div>
+      </div>
+      <div class="scroll-steps">
+        <div class="scroll-step" data-step="map-1">
+          <div class="step-content">
+            <h3>Data Center Alley</h3>
+            <p>Loudoun County, Virginia holds the greatest concentration of data centers on Earth. The corridor along Route 7 and Route 28 is the physical backbone of the internet.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="map-2">
+          <div class="step-content">
+            <h3>Who's Building?</h3>
+            <p>AWS, Microsoft, Google, and Meta operate the largest facilities — some topping 300 MW each. A single campus now consumes more power than entire medium-sized cities.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="map-3">
+          <div class="step-content">
+            <h3>Growth is Spreading</h3>
+            <p>Loudoun is saturating. The frontier has shifted to Prince William County, where even larger campuses are being built — even as the power grid reaches its limits.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="map-4">
+          <div class="step-content">
+            <h3>The Pipeline</h3>
+            <p>These planned facilities represent 47 GW of contracted power — more than twice Virginia's entire current generation capacity. Most won't get power for 3–5 years.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 2: DEMAND TIMELINE ===================== -->
+  <section id="section-demand" class="scroll-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 2 · The Power Hungry Cloud</p>
+      <h2>From Footnote to Dominant Consumer</h2>
+      <p class="section-intro">In 2015, data centers used less than 6% of Virginia's electricity. By 2024, that share hit 24%. By 2035, it could be 60%.</p>
+    </div>
+
+    <div class="scrollytelling-container" id="demand-scrollytelling">
+      <div class="sticky-viz" id="demand-sticky">
+        <div class="viz-container">
+          <svg id="demand-chart"></svg>
+          <div id="demand-tooltip" class="tooltip hidden"></div>
+        </div>
+        <div id="household-equiv" class="household-equiv-panel">
+          <div class="equiv-label">Current data center demand equals powering:</div>
+          <div id="equiv-count" class="equiv-count">0</div>
+          <div class="equiv-unit">homes</div>
+          <div id="equiv-icons" class="equiv-icons"></div>
+        </div>
+      </div>
+      <div class="scroll-steps">
+        <div class="scroll-step" data-step="demand-1">
+          <div class="step-content">
+            <h3>The 2020 Acceleration</h3>
+            <p>The pandemic-era surge in cloud computing and streaming triggered a massive wave of data center investment. Demand jumped 20% in a single year.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="demand-2">
+          <div class="step-content">
+            <h3>The AI Inflection Point (2023–2025)</h3>
+            <p>AI training and inference compute exploded demand. Individual facility requests jumped from 30 MW to 300 MW — then to several gigawatts each. This isn't incremental growth. It's a step change.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="demand-3">
+          <div class="step-content">
+            <h3>Scale in Human Terms</h3>
+            <p>A 100 MW data center consumes as much electricity as 80,000 homes. Northern Virginia currently hosts ~4,000 MW of live capacity — equivalent to powering <strong>3.2 million homes</strong>. The pipeline has 30× more.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="demand-4">
+          <div class="step-content">
+            <h3>The Projection</h3>
+            <p>Dominion Energy's own forecast: data center demand will grow 85% over the next 15 years. By 2035, data centers alone could require more power than all of Virginia uses today.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3: GRID STRESS ===================== -->
+  <section id="section-grid" class="scroll-section dark-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 3 · The Grid Is Hitting Its Ceiling</p>
+      <h2>47 GW of Demand. 22 GW of Supply.</h2>
+      <p class="section-intro">The contracted data center pipeline already exceeds Virginia's total generation capacity by more than 2×. Something has to give.</p>
+    </div>
+
+    <div class="grid-stress-layout">
+      <div class="gauge-panel">
+        <div id="grid-gauge-container" class="viz-container"></div>
+      </div>
+      <div class="grid-facts-panel">
+        <div class="fact-card">
+          <div class="fact-icon">⚡</div>
+          <div class="fact-number">22 GW</div>
+          <div class="fact-label">Dominion's Total Generation</div>
+        </div>
+        <div class="fact-card warning">
+          <div class="fact-icon">📋</div>
+          <div class="fact-number">47 GW</div>
+          <div class="fact-label">Contracted Data Center Pipeline</div>
+        </div>
+        <div class="fact-card critical">
+          <div class="fact-icon">🚫</div>
+          <div class="fact-label">Dominion paused new connections in Eastern Loudoun — July 2025</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">💰</div>
+          <div class="fact-number">$50.1B</div>
+          <div class="fact-label">Dominion's 5-Year Capital Plan (+16%)</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">🏗️</div>
+          <div class="fact-number">$17B</div>
+          <div class="fact-label">Specifically for Data Center Infrastructure</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-header" style="margin-top: 4rem;">
+      <h3>The Connection Queue</h3>
+      <p class="section-intro">Projects requested in 2025 won't get power until 2028–2030. The wait is growing.</p>
+    </div>
+    <div class="viz-container wide">
+      <svg id="queue-chart"></svg>
+      <div id="queue-tooltip" class="tooltip hidden"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 4: ENERGY SOURCE ===================== -->
+  <section id="section-energy" class="scroll-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 4 · Where Does the Power Come From?</p>
+      <h2>Mostly Gas. Despite the Pledges.</h2>
+      <p class="section-intro">Every major tech company has pledged "100% renewable energy." Virginia's grid is 51% natural gas. The gap between marketing and reality is large.</p>
+    </div>
+
+    <div class="scrollytelling-container" id="energy-scrollytelling">
+      <div class="sticky-viz" id="energy-sticky">
+        <div class="viz-container">
+          <div id="sankey-container"></div>
+          <div id="energy-tooltip" class="tooltip hidden"></div>
+        </div>
+      </div>
+      <div class="scroll-steps">
+        <div class="scroll-step" data-step="energy-1">
+          <div class="step-content">
+            <h3>The Actual Grid Mix</h3>
+            <p>51% natural gas. 30% nuclear. 8% solar and wind. 5% coal. When a data center flips on, that's the power it's drawing — not the renewable energy credits it purchases.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="energy-2">
+          <div class="step-content">
+            <h3>RECs vs. Reality</h3>
+            <p>Tech companies buy Renewable Energy Certificates (RECs), which allow them to claim renewable power. But RECs are often from solar farms in other states. The electrons flowing into Ashburn are still mostly from burning gas.</p>
+          </div>
+        </div>
+        <div class="scroll-step" data-step="energy-3">
+          <div class="step-content">
+            <h3>The Offshore Wind Promise</h3>
+            <p>Dominion's Coastal Virginia Offshore Wind project (2.6 GW) is the largest offshore wind farm in the US. It's framed partly as data center infrastructure. But it won't change the fundamental math of a grid that needs 47 GW more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5: WATER ===================== -->
+  <section id="section-water" class="scroll-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 5 · The Water Nobody Talks About</p>
+      <h2>12% of the Potomac Basin. In Summer.</h2>
+      <p class="section-intro">Data centers use water to cool servers. In peak summer, they consume 15 million gallons per day from a river that supplies drinking water to 5 million people — right when the river is at its lowest.</p>
+    </div>
+
+    <div class="viz-container wide">
+      <svg id="water-heatmap"></svg>
+      <div id="water-tooltip" class="tooltip hidden"></div>
+    </div>
+
+    <div class="water-stats-row">
+      <div class="water-stat">
+        <div class="water-stat-number">4M</div>
+        <div class="water-stat-label">gallons/day average</div>
+      </div>
+      <div class="water-stat peak">
+        <div class="water-stat-number">15M</div>
+        <div class="water-stat-label">gallons/day peak (July)</div>
+      </div>
+      <div class="water-stat">
+        <div class="water-stat-number">12%</div>
+        <div class="water-stat-label">of basin consumptive use in summer</div>
+      </div>
+      <div class="water-stat">
+        <div class="water-stat-number">5M</div>
+        <div class="water-stat-label">people drinking from the Potomac</div>
+      </div>
+      <div class="water-stat warning">
+        <div class="water-stat-number">100M sq ft</div>
+        <div class="water-stat-label">of new data center space planned</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 6: MONEY ===================== -->
+  <section id="section-money" class="scroll-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 6 · Follow the Money</p>
+      <h2>The Best Taxpayer — and the Hidden Costs</h2>
+      <p class="section-intro">Data centers generate $0.96 of net benefit for every $0.04 they cost Loudoun County. They've cut residential property tax rates every year for a decade. But that calculus may be changing.</p>
+    </div>
+
+    <div class="two-col-viz">
+      <div class="viz-container">
+        <h3 class="viz-title">Tax Revenue vs. County Cost</h3>
+        <svg id="tax-revenue-chart"></svg>
+        <div id="tax-tooltip" class="tooltip hidden"></div>
+      </div>
+      <div class="viz-container">
+        <h3 class="viz-title">Who Controls the Cloud?</h3>
+        <div id="treemap-container"></div>
+        <div id="treemap-tooltip" class="tooltip hidden"></div>
+      </div>
+    </div>
+
+    <div class="money-callout">
+      <div class="callout-card green">
+        <div class="callout-headline">$895M–$1.2B</div>
+        <div class="callout-body">Annual data center tax revenue in Loudoun County — 38% of the entire General Fund</div>
+      </div>
+      <div class="callout-card amber">
+        <div class="callout-headline">$0.04</div>
+        <div class="callout-body">Cost to the county for every $1 of revenue. Typical business: $0.25. The math is extraordinary.</div>
+      </div>
+      <div class="callout-card red">
+        <div class="callout-headline">Externalized</div>
+        <div class="callout-body">Carbon emissions, grid infrastructure costs, water stress, and community disruption don't show up in county budgets — but they're real.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 7: FUTURE ===================== -->
+  <section id="section-future" class="scroll-section dark-section">
+    <div class="section-header">
+      <p class="eyebrow">Section 7 · What Happens Next?</p>
+      <h2>The Pipeline Is Bigger Than the Grid</h2>
+      <p class="section-intro">47 GW contracted. 22 GW available. 3–5 year connection waits. A $50 billion utility investment. The cloud isn't weightless — it's right here, and it's growing.</p>
+    </div>
+
+    <div class="future-scenarios">
+      <div class="scenario-card" id="scenario-bau">
+        <h4>Business as Usual</h4>
+        <p>Gas plants, transmission lines, and substations race to catch up. Carbon emissions climb. Water stress intensifies. Loudoun residents keep their low tax rates but live next to industrial infrastructure.</p>
+        <div class="scenario-badge amber">Likely</div>
+      </div>
+      <div class="scenario-card" id="scenario-renewable">
+        <h4>Accelerated Renewables</h4>
+        <p>Offshore wind, solar, and battery storage scale rapidly. Data centers run on genuinely clean power. Water-cooled facilities adopt closed-loop systems. The AI boom becomes a climate lever.</p>
+        <div class="scenario-badge green">Optimistic</div>
+      </div>
+      <div class="scenario-card" id="scenario-moderate">
+        <h4>Demand Moderation</h4>
+        <p>AI efficiency improves dramatically. Compute-per-watt ratios soar. Data centers relocate to regions with abundant power and cooler climates. NOVA stops being the only option.</p>
+        <div class="scenario-badge blue">Uncertain</div>
+      </div>
+    </div>
+
+    <div class="closing-statement">
+      <blockquote>
+        "Every Google search, every Netflix stream, every ChatGPT prompt, every Zoom call runs through a building in Loudoun County that uses as much power as a small city."
+      </blockquote>
+      <p class="closing-sub">The cloud isn't up there. It's right here. And what we do with it matters.</p>
+    </div>
+
+    <div class="sources-panel">
+      <h4>Data Sources</h4>
+      <ul class="sources-list">
+        <li>Dominion Energy IRP Filings — demand forecasts, generation capacity, capital plans</li>
+        <li>JLARC "Data Centers in Virginia" Report (2024) — comprehensive statistics</li>
+        <li>Loudoun County Budget Office FY2026 — tax revenue breakdowns</li>
+        <li>ICPRB Data Center Water Use Study — Potomac basin consumption data</li>
+        <li>EIA Virginia Electricity Profile — generation by source</li>
+        <li>DC Byte / DatacenterHawk — facility inventory and capacity data</li>
+        <li>VPM / Bay Journal — investigative reporting on community impact</li>
+      </ul>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
